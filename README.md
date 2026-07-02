@@ -30,10 +30,12 @@ docker run -p 80:80 api-js-container
 ## Publicar en DockerHub
 
 ```bash
-docker tag api-js-container <usuario_dockerhub>/api-js-container:latest
-docker login
-docker push <usuario_dockerhub>/api-js-container:latest
+docker tag api-js-container croketis/api-js-container:latest
+docker login -u croketis
+docker push croketis/api-js-container:latest
 ```
+
+Imagen publicada: <https://hub.docker.com/r/croketis/api-js-container>
 
 ## Desplegar en Azure Container Instances
 
