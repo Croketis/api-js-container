@@ -1,0 +1,15 @@
+{
+  "name": "api-js-container",
+  "version": "1.0.0",
+  "description": "App Node.js/Express para desplegar en Azure Container Instances",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
